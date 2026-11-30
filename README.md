@@ -336,8 +336,3 @@ The landing page capture is included below. The root-level login, dashboard, and
 | View | Screenshot |
 |---|---|
 | Landing page | ![ResumeAI landing page](screenshots/landing-page.png) |
-| Dashboard | Add a sanitized capture as `screenshots/dashboard.png` |
-| Analysis results | Add a sanitized capture as `screenshots/analysis-results.png` |
-| History and profile | Add a sanitized capture as `screenshots/history.png` |
-
-Only add genuine screenshots after removing or redacting account emails, candidate names, resume content, and other personal data.

@@ -1,0 +1,54 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node/Vite
+node_modules/
+dist/
+coverage/
+.vite/
+.netlify/
+
+# Local data, databases, and generated outputs
+backend/data/
+backend/uploads/
+backend/reports/
+backend/models/
+uploads/
+reports/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+*.db-*
+*.log
+*.tmp
+*.bak
+backend/evaluation-report*.json
+backend/evaluation*.jsonl
+backend/local-resume-texts*.json
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+
+# Local UI captures may contain account or candidate information.
+/image.png
+/image-[0-9]*.png

@@ -6,7 +6,7 @@ import {
   Sparkles, Target, Trash2, Upload, UserRound, X,
 } from "lucide-react";
 
-const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? "" : "http://127.0.0.1:8000");
+const API_URL = import.meta.env.VITE_API_URL || "";
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const AnalysisChart = lazy(() => import("./AnalysisChart.jsx"));
 async function api(path, options = {}) {
